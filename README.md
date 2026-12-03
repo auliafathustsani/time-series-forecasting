@@ -16,7 +16,7 @@ Periode analisis: Januari 1992 – Desember 2019 (336 observasi). Data latih 268
 
 | Berkas / folder | Keterangan |
 |---|---|
-| `Laporan_24-534388-PA-22661_Aulia Fathus Tsani.pdf` | Laporan |
+| `Laporan_24-534388-PA-22661_Aulia_Fathus_Tsani.pdf` | Laporan |
 | `Peramalan_Time_Series.ipynb` | Notebook lengkap: eksplorasi data sampai evaluasi |
 | `data/MRTSSM448USN.csv` | Data mentah dari FRED |
 | `results/metrics.csv` | Tabel MAE, RMSE, dan MAPE semua metode pada data uji |
